@@ -19,10 +19,13 @@
   <project path="external/dtc" name="PixelOS-AOSP/android_external_dtc" groups="pdk" remote="github" />
   <project path="external/dng_sdk" name="PixelOS-AOSP/android_external_dng_sdk" groups="pdk" remote="github" />
   <project path="external/e2fsprogs" name="PixelOS-AOSP/android_external_e2fsprogs" groups="pdk" remote="github" />
+  <project path="external/google-highway" name="PixelOS-AOSP/android_external_google-highway" groups="pdk" remote="github" />
   <project path="external/gptfdisk" name="PixelOS-AOSP/android_external_gptfdisk" groups="pdk" remote="github" />
   <project path="external/libjxl" name="PixelOS-AOSP/android_external_libjxl" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-AOSP/android_external_mksh" groups="pdk" remote="github" />
+  <project path="external/skia" name="PixelOS-AOSP/android_external_skia" groups="pdk,qcom_msm8x26" remote="github" />
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
+  <project path="external/XMP-Toolkit-SDK" name="PixelOS-AOSP/android_external_XMP-Toolkit-SDK" groups="pdk" remote="github" />
   <project path="external/zstd" name="PixelOS-AOSP/android_external_zstd" groups="pdk" remote="github" />
   <project path="frameworks/av" name="PixelOS-AOSP/android_frameworks_av" groups="pdk,sysui-studio" remote="github" />
   <project path="frameworks/base" name="PixelOS-AOSP/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
@@ -64,6 +67,7 @@
   <project path="system/security" name="PixelOS-AOSP/android_system_security" groups="pdk" remote="github" />
   <project path="system/update_engine" name="PixelOS-AOSP/android_system_update_engine" groups="pdk" remote="github" />
   <project path="system/vold" name="PixelOS-AOSP/android_system_vold" groups="pdk" remote="github" />
+  <project path="system/zygote" name="PixelOS-AOSP/android_system_zygote" groups="pdk" remote="github" />
   <project path="trusty/user/base" name="PixelOS-AOSP/android_trusty_user_base" groups="trusty,pdk" remote="github" />
   <project path="vendor/lineage" name="PixelOS-AOSP/android_vendor_lineage" remote="github" />
   <project path="vendor/custom" name="PixelOS-AOSP/android_vendor_custom" remote="github" />
